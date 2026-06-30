@@ -1,0 +1,43 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Build output
+dist
+build
+out
+
+# Env files
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project specific generated content
+playground/outputs/*
+!playground/outputs/.gitkeep
+playground/previews/*
+!playground/previews/.gitkeep
+playground/screenshots/*
+!playground/screenshots/.gitkeep
+assets/recordings/*
+!assets/recordings/.gitkeep
+assets/screenshots/*
+!assets/screenshots/.gitkeep
